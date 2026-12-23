@@ -1,0 +1,10 @@
+[Unit]
+Description=Check websites, services and disk; alert on Discord
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=server-alert
+ExecStart=/usr/local/bin/server-alert.py
+StateDirectory=server-alert
